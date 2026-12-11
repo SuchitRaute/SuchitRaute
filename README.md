@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Suchit+Raute+%F0%9F%91%8B;DSA+Enthusiast;Cybersecurity+Enthusiast" alt="Hi, I'm Suchit Raute" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Suchit+Raute+%F0%9F%91%8B;AI%2FML+Learner;Cybersecurity+Aspirant;DSA+Practitioner" alt="Hi, I'm Suchit Raute" />
 
-### DSA Enthusiast | Cybersecurity Enthusiast
+### AI/ML | Cybersecurity | Data Structures & Algorithms
 
 *Learning, building, and solving problems every day.*
 
@@ -13,16 +13,16 @@
 
 ## 👨‍💻 About Me
 
--🎓 Third-year B.Tech CSBS student at JSPM RSCOE, Pune
--🤖 Interested in Artificial Intelligence and Machine Learning
--🧪 Learning Machine Learning concepts and building intelligent solutions with Python
--📊 Exploring how data and AI models can solve real-world problems
--🔐 Passionate about Cybersecurity and SOC fundamentals
--🛡️ Learning Networking, and security analysis
--🧬 Interested in applying AI to cybersecurity and threat detection
--🧠 Practicing Data Structures & Algorithms
--🔨 Building projects to apply what I learn
--🚀 Passionate about learning, problem-solving, and building secure, intelligent solutions
+- 🎓 Third-year B.Tech CSBS student at JSPM RSCOE, Pune
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🧪 Learning Machine Learning concepts and building intelligent solutions with Python
+- 📊 Exploring how data and AI models can solve real-world problems
+- 🔐 Passionate about Cybersecurity and SOC fundamentals
+- 🛡️ Learning Networking and security analysis
+- 🧬 Interested in applying AI to cybersecurity and threat detection
+- 🧠 Practicing Data Structures & Algorithms
+- 🔨 Building projects to apply what I learn
+- 🚀 Passionate about learning, problem-solving, and building secure, intelligent solutions
 
 ---
 
@@ -104,12 +104,12 @@ through practical industry experience.
 
 ## 💼 Areas of Interest
 
-- Cybersecurity
-- Full Stack Web Development
-- Backend Development & APIs
+- Artificial Intelligence & Machine Learning
+- Cybersecurity & SOC Analysis
+- Network Security
+- Data Structures & Algorithms
 - Database Management
 - Software Development
-
 
   
 ## 🤝 Let's Connect

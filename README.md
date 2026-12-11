@@ -13,13 +13,16 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Third-year B.Tech CSBS student at JSPM RSCOE, Pune
-- 💻 Interested in Full Stack Web Development and Software Engineering
-- 🔨 Building projects to strengthen my development skills
-- 🌐 Learning web technologies, databases, and backend development
-- 🧠 Practicing Data Structures & Algorithms
-- 🔐 Exploring Cybersecurity and SOC fundamentals
-- 🚀 Passionate about learning, problem-solving, and building real-world applications
+-🎓 Third-year B.Tech CSBS student at JSPM RSCOE, Pune
+-🤖 Interested in Artificial Intelligence and Machine Learning
+-🧪 Learning Machine Learning concepts and building intelligent solutions with Python
+-📊 Exploring how data and AI models can solve real-world problems
+-🔐 Passionate about Cybersecurity and SOC fundamentals
+-🛡️ Learning Networking, and security analysis
+-🧬 Interested in applying AI to cybersecurity and threat detection
+-🧠 Practicing Data Structures & Algorithms
+-🔨 Building projects to apply what I learn
+-🚀 Passionate about learning, problem-solving, and building secure, intelligent solutions
 
 ---
 

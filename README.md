@@ -7,6 +7,8 @@
 
 *Learning, building, and solving problems every day.*
 
+🌐 **Portfolio:** [suchitraute.vercel.app](https://suchitraute.vercel.app/)
+
 </div>
 
 ---
@@ -14,18 +16,12 @@
 ## 👨‍💻 About Me
 
 - 🎓 Third-year B.Tech CSBS student at JSPM RSCOE, Pune
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🧪 Learning Machine Learning concepts and building intelligent solutions with Python
-- 📊 Exploring how data and AI models can solve real-world problems
-- 🔐 Passionate about Cybersecurity and SOC fundamentals
-- 🛡️ Learning Networking and security analysis
-- 🧬 Interested in applying AI to cybersecurity and threat detection
-- 🧠 Practicing Data Structures & Algorithms
-- 🔨 Building projects to apply what I learn
-- 🚀 Passionate about learning, problem-solving, and building secure, intelligent solutions
+- 🤖 Aspiring AI/ML Engineer exploring intelligent, data-driven solutions
+- 🔐 Passionate about Cybersecurity, Networking, and SOC Analysis
+- 🧠 Practicing Data Structures & Algorithms and problem-solving
+- 🚀 Building real-world projects and continuously expanding my technical skills
 
 ---
-
 
 ## 🎯 Career Objective
 
@@ -34,21 +30,13 @@ skills, work on real-world projects, collaborate with teams, and grow
 through practical industry experience.
 
 
-
-
-
 ## 📊 GitHub Statistics
-
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=SuchitRaute&theme=dark&hide_border=true&background=00000000" alt="Suchit's GitHub Streak" />
 </p>
 
-
 ---
-
-
-
 
 ## 👾 My Contribution Galaxy
 
@@ -58,9 +46,7 @@ through practical industry experience.
   <img alt="Galaga contribution animation" src="https://raw.githubusercontent.com/SuchitRaute/SuchitRaute/output/galaga-contribution-graph.svg" width="100%">
 </picture>
 
-
 ---
-
 
 <h2 align="center">⚡ Tech Stack & Skills</h2>
 
@@ -89,7 +75,6 @@ through practical industry experience.
   <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /></a>
 </p>
 
-
 ---
 
 ## 🚀 Key Projects
@@ -101,7 +86,6 @@ through practical industry experience.
 
 ---
 
-
 ## 💼 Areas of Interest
 
 - Artificial Intelligence & Machine Learning
@@ -111,10 +95,13 @@ through practical industry experience.
 - Database Management
 - Software Development
 
-  
+---
+
 ## 🤝 Let's Connect
 
 <div align="center">
+
+🌐 **Portfolio:** [suchitraute.vercel.app](https://suchitraute.vercel.app/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SuchitRaute)
 

@@ -25,10 +25,7 @@
 
 ## 🎯 Career Objective
 
-Aspiring software developer looking for opportunities to apply my technical
-skills, work on real-world projects, collaborate with teams, and grow
-through practical industry experience.
-
+Aspiring AI/ML Engineer with a strong interest in Cybersecurity, seeking opportunities to apply my technical skills, develop intelligent and secure solutions, contribute to real-world projects, and grow through practical industry experience.
 
 ## 📊 GitHub Statistics
 
